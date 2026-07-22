@@ -1,0 +1,6 @@
+{
+  "name": "Nuvora - AI Image SaaS",
+  "description": "Plataforma SaaS comercial de criação e melhoria de imagens com IA, com assinatura Stripe por R$ 69,90/mês, paywall e Modo Melhoria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
